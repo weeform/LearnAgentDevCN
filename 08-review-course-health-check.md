@@ -707,6 +707,6 @@ P0–P6 全部落地，**篇数 126 → 128，全库 411,738 → 431,986 字符�
 - **`capstones/`**：c24 / c25 / c26 三个 starter（含样例数据、最小基线、验收测试）；`python capstones/run_acceptance.py` → 3/3 通过（共 15 个验收用例，含 C26 的「写后崩溃 → 对账 → 续跑无重复」故障注入）。
 - **`90-glossary.md`**：112 条术语（一句话 + 最详细的一篇，114 条链接 0 断）——清掉 8.5 挂了轮的术语表欠账。
 - **`91-topic-index.md`**：64 条「现象 → 先读 / 再读」索引（133 条链接 0 断）——清掉主题索引欠账。
-- **`scripts/build_site.py` + `.github/workflows/pages.yml`**：静态阅读站生成器（168 页 + 首页 + 搜索，侧栏 / 上下篇 / 全文搜索；站内相对链接 8,700+ 条 0 断），`site/` 已 gitignore；需在 GitHub Settings → Pages 把 Source 设为 GitHub Actions 才会真正上线。
+- **`scripts/build_site.py` + `.github/workflows/pages.yml`**：静态阅读站生成器（168 页 + 首页 + 搜索，侧栏 / 上下篇 / 全文搜索；站内相对链接 8,700+ 条 0 断），`site/` 已 gitignore；已通过 GitHub API 启用 Pages（`build_type=workflow`）并推送触发部署成功：<https://weeform.github.io/LearnAgentDevCN/>。
 - README / AGENTS / 总纲 §1 补了新入口（在线站、术语表、主题索引、code/、capstones/）。
 - **仍未做**：8.2-③ 两笔体例账、8.4 次级候选、8.5 其余项（并发指路 / 必读按需分档 / C17 指针）。
