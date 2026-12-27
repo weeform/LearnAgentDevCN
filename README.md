@@ -8,6 +8,18 @@
 
 ---
 
+## 在线读 · 速查 · 动手
+
+| 入口 | 是什么 |
+|---|---|
+| [在线阅读站](https://weeform.github.io/LearnAgentDevCN/) | 渲染好的全部 128 篇：目录、上下篇、全文搜索（手机友好）。本地构建：`pip install -r requirements-dev.txt && python scripts/build_site.py` |
+| [90 · 术语表](90-glossary.md) | 按名字查：一句话定义 + 最详细的一篇 |
+| [91 · 主题索引](91-topic-index.md) | 按现象查：我遇到这个问题该读哪篇 |
+| [`code/`](code/README.md) | 7 个离线可跑的最小代码锚点：`python code/run_all_tests.py` |
+| [`capstones/`](capstones/README.md) | 三个结课项目的 starter + 验收测试：`python capstones/run_acceptance.py` |
+
+---
+
 ## 开始使用
 
 ```bash

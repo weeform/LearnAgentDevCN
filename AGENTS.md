@@ -16,6 +16,10 @@
 | 想最快做出一个能用的 Agent | `00-curriculum-overview.md` 第 5.2 节「MVP 路径：最短能用的 20 篇」 |
 | 找下一课读到哪了 | `progress.md`（本地文件，见第 5 节的自举规则） |
 | 想知道课程还缺什么 | `08-review-course-health-check.md` |
+| 按名字查术语 | `90-glossary.md`（一句话 + 最详细的一篇） |
+| 按现象查读哪篇 | `91-topic-index.md` |
+| 想动手跑代码 / 做项目 | `code/README.md`（7 个离线锚点，`python code/run_all_tests.py`）· `capstones/README.md`（3 个 starter，`python capstones/run_acceptance.py`） |
+| 手机在线读 | <https://weeform.github.io/LearnAgentDevCN/>（`python scripts/build_site.py` 本地构建，依赖见 `requirements-dev.txt`） |
 | 进入阶段 0（正文已整理） | `01-stage-0-model-api/README.md` |
 
 阅读顺序约定：**先 `00`，再按阶段号推进**；只想先做出来一遍的，走 `00` 第 5.2 节的 20 篇 MVP 路径，跳过哪些、什么时候回来补都写在那里。每篇正文末尾有 3 道思考题（参考思路折叠），末尾是「下一篇」或「自测」，读完立刻知道接哪篇。
@@ -38,6 +42,13 @@
 | `06-stage-5-production-engineering/` | 阶段 5 · 工程化（观测 / 评测 / 成本 / 安全） | 已整理（5 门课 / 24 篇） |
 | `07-stage-6-capstone/` | 阶段 6 · 实战项目 | 已整理（3 门课 / 15 篇） |
 | `08-review-course-health-check.md` | 全课程体检：必修缺口、应强化项、待拍板事项 | 已完成 |
+| `90-glossary.md` | 术语表：按名字查，一句话 + 最详细的一篇 | 已完成 |
+| `91-topic-index.md` | 主题索引：按症状 / 问题反查篇目 | 已完成 |
+| `code/` | 7 个离线可运行的最小代码锚点 + 测试（`run_all_tests.py`） | 已完成 |
+| `capstones/` | 三个结课项目的 starter + 验收测试（`run_acceptance.py`） | 已完成 |
+| `scripts/build_site.py` | 生成静态阅读站到 `site/`（GitHub Pages；`site/` 已 gitignore） | 已完成 |
+| `.github/workflows/pages.yml` | push main 自动构建并部署 GitHub Pages | 已完成 |
+| `requirements-dev.txt` | 构建阅读站所需依赖（仅 `markdown`） | 已完成 |
 | `book/planning/` | 书稿筹备相关草稿（不纳入版本库） | 进行中 |
 | `progress.template.md` | 进度看板**骨架模板**（入库共享） | 已完成 |
 | `progress.md` | 进度看板**本地副本**（gitignore，每人各自生成） | 本地生成 |

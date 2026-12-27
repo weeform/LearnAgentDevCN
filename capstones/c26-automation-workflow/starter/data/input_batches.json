@@ -1,0 +1,9 @@
+{
+  "batches": [
+    {"batch_id": "b0", "items": ["item-01", "item-02", "item-03", "item-04"]},
+    {"batch_id": "b1", "items": ["item-05", "item-06", "item-07", "item-08"]},
+    {"batch_id": "b2", "items": ["item-09", "item-10", "item-11", "item-12"]},
+    {"batch_id": "b3", "items": ["item-13", "item-14", "item-15", "item-16"]},
+    {"batch_id": "b4", "items": ["item-17", "item-18", "item-19", "item-20"]}
+  ]
+}

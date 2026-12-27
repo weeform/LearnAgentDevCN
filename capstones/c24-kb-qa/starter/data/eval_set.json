@@ -1,0 +1,12 @@
+[
+  {"id": "q1", "question": "图书签收后几天内可以无理由退货？", "type": "answerable", "gold_doc": "returns", "keyword": "7 天"},
+  {"id": "q2", "question": "退款多久到账？", "type": "answerable", "gold_doc": "returns", "keyword": "3 个工作日"},
+  {"id": "q3", "question": "图书缺页可以换货吗？", "type": "answerable", "gold_doc": "exchange", "keyword": "换货"},
+  {"id": "q4", "question": "换货的运费由谁承担？", "type": "answerable", "gold_doc": "exchange", "keyword": "运费"},
+  {"id": "q5", "question": "现货图书多久发货？", "type": "answerable", "gold_doc": "shipping", "keyword": "48 小时"},
+  {"id": "q6", "question": "100 积分可以抵扣多少钱？", "type": "answerable", "gold_doc": "points", "keyword": "1 元"},
+  {"id": "q7", "question": "积分有效期是多久？", "type": "answerable", "gold_doc": "points", "keyword": "12 个月"},
+  {"id": "q8", "question": "怎么申请电子发票？", "type": "answerable", "gold_doc": "invoice", "keyword": "我的订单"},
+  {"id": "q9", "question": "你们支持货到付款吗？", "type": "unanswerable"},
+  {"id": "q10", "question": "可以给朋友送蛋糕吗？", "type": "unanswerable"}
+]

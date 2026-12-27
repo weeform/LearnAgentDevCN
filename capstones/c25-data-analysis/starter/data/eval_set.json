@@ -1,0 +1,10 @@
+[
+  {"id": "a1", "question": "一共有多少笔订单？", "kind": "number"},
+  {"id": "a2", "question": "总销售额是多少？", "kind": "number"},
+  {"id": "a3", "question": "华北地区销售额是多少？", "kind": "number"},
+  {"id": "a4", "question": "图书类目的订单数是多少？", "kind": "number"},
+  {"id": "a5", "question": "平均每笔订单金额是多少？", "kind": "number"},
+  {"id": "a6", "question": "2026 年 3 月的销售额是多少？", "kind": "number"},
+  {"id": "a7", "question": "销售额最高的地区是哪个？", "kind": "text"},
+  {"id": "a8", "question": "电子类目一共卖了多少件？", "kind": "number"}
+]
