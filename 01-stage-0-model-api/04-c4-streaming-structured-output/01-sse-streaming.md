@@ -100,7 +100,9 @@ import json, httpx
 
 def stream_chat(payload, headers):
     buf = ""
-    with httpx.stream("POST", URL, json=payload, headers=headers, timeout=None) as r:
+    # read 超时按「最长静默」设：模型想几十秒很正常，但不能不设（None 会无限挂住）
+    timeout = httpx.Timeout(connect=5.0, read=60.0, write=10.0, pool=10.0)
+    with httpx.stream("POST", URL, json=payload, headers=headers, timeout=timeout) as r:
         r.raise_for_status()
         for line in r.iter_lines():
             if not line:
@@ -125,7 +127,7 @@ def stream_chat(payload, headers):
 
 - `iter_lines()` 已经按行切分，但你仍要处理**空行分隔**的语义；
 - `delta` 可能**完全为空**（比如 role 消息），要做防御；
-- 超时设成 `None` 或足够大，别用默认的短超时；
+- 超时用 `httpx.Timeout(...)` 显式设：`read` 给到能盖住模型最长静默（几十秒），别用默认短超时，也别设 `None`——`None` 会让连接无限期挂住；
 - 每个 chunk 都可能是半个 UTF-8 字符吗？——不会，SSE 层已是完整行，但**一个汉字可能被拆成多个 chunk**，拼接即可，不要按 chunk 做语义处理。
 
 ## 8. 小结

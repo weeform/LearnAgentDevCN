@@ -78,17 +78,17 @@ BPE 对数字的处理很不友好，`2024` 可能被切成 `20` + `24`，`3.141
 同一份数据：
 
 ```json
-// pretty：约 90 token
+// pretty：约 22 token
 {
   "name": "search",
   "arguments": { "query": "kv cache" }
 }
 
-// minified：约 45 token
+// minified：约 12 token
 {"name":"search","arguments":{"query":"kv cache"}}
 ```
 
-缩进、换行、空格**全都是 token**。工具返回值如果 pretty-print，可能白花一倍的钱。
+缩进、换行、空格**全都是 token**。工具返回值如果 pretty-print，token 可能多出近一倍。（数字按 `tiktoken` 的 `o200k_base` 实测；换分词器会有几个 token 出入，比例相近。）
 
 **做法**：**进模型的内容一律 minify**，给用户看的再格式化。
 
@@ -114,8 +114,8 @@ text[-8000:]   # 危险
 
 两种坏法：
 
-- 切在**token 中间**，产生乱码 token，模型行为变得不可预测；
-- 切在**多字节字符中间**（中文、emoji），直接产生非法字符串，某些 API 会报 400。
+- 切在**token 中间**：一个多 token 的词被劈成两半，模型看到的是碎片，行为变得不可预测；
+- 切在**多字节字符中间**：Python `str` 按码点切片不会劈开 UTF-8；但按字节截断（`bytes` / 某些按字节处理的底层库）会直接产生非法字符串，某些 API 会报 400。
 
 **做法**：截断必须在 token 层面做——先编码成 token 序列，切，再解码回文本（`tiktoken` 支持 encode/decode）。
 
